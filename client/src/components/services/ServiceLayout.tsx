@@ -8,12 +8,13 @@ import ProcessTimeline from "./ProcessTimeline";
 import DocumentsRequired from "./DocumentsRequired";
 import ServiceCTA from "./ServiceCTA";
 
-import type {ServiceData} from "../../data/services";
+
+import type { ServiceData } from "../../data/services";
 
 
-interface Props{
+interface Props {
 
-service:ServiceData;
+service: ServiceData;
 
 }
 
@@ -24,64 +25,35 @@ service
 }:Props){
 
 
-
 return(
-
 
 <main>
 
-
-{/* HERO */}
 
 <HeroSection
 service={service}
 />
 
 
-
-
-
-{/* QUICK INFORMATION */}
-
 <KeyInformation
 service={service}
 />
 
-
-
-
-
-{/* SERVICE DESCRIPTION */}
 
 <AboutService
 service={service}
 />
 
 
-
-
-
-{/* FEATURES */}
-
 <ServiceFeatures
 features={service.features}
 />
 
 
-
-
-
-{/* BENEFITS */}
-
 <Benefits
 service={service}
 />
 
-
-
-
-
-{/* PRICING */}
 
 {
 service.pricing &&
@@ -91,20 +63,10 @@ pricing={service.pricing}
 }
 
 
-
-
-
-{/* PROCESS */}
-
 <ProcessTimeline
 service={service}
 />
 
-
-
-
-
-{/* DOCUMENTS */}
 
 {
 service.documents &&
@@ -115,15 +77,10 @@ service={service}
 
 
 
-
-
-{/* FINAL CTA */}
-
 <ServiceCTA/>
 
 
 </main>
-
 
 )
 

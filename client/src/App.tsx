@@ -1,20 +1,24 @@
 import {
-Routes,
-Route,
-useLocation
+  Routes,
+  Route,
+  useLocation
 } from "react-router-dom";
 
 import {
-AnimatePresence
+  AnimatePresence
 } from "framer-motion";
 
 
+// Layout
 import MainLayout from "./layout/MainLayout";
 
+
+// Common
 import PageTransition from "./components/common/PageTransition";
 import ScrollToTop from "./components/common/ScrollToTop";
 
 
+// Pages
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
@@ -24,6 +28,8 @@ import Process from "./pages/Process";
 import FAQ from "./pages/FAQ";
 
 
+
+// Service Pages
 import Accounting from "./pages/services/Accounting";
 import GST from "./pages/services/GST";
 import IncomeTax from "./pages/services/IncomeTax";
@@ -38,11 +44,11 @@ function App(){
 const location = useLocation();
 
 
-return (
+return(
 
 <>
 
-<ScrollToTop />
+<ScrollToTop/>
 
 
 <AnimatePresence mode="wait">
@@ -54,7 +60,11 @@ key={location.pathname}
 >
 
 
-<Route element={<MainLayout/>}>
+<Route
+element={
+<MainLayout/>
+}
+>
 
 
 <Route
@@ -134,8 +144,9 @@ element={
 
 
 
-{/* SERVICE PAGES */}
 
+
+{/* SERVICE ROUTES */}
 
 
 <Route
@@ -205,6 +216,7 @@ element={
 
 
 </Route>
+
 
 
 </Routes>
