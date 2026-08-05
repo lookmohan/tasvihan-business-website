@@ -1,131 +1,330 @@
 const Onboarding = () => {
 
-  const steps = [
-    {
-      number: "01",
-      title: "Free Consultation",
-      description:
-        "Schedule a consultation with our experts to understand your business requirements and choose the right service."
-    },
-    {
-      number: "02",
-      title: "Document Collection",
-      description:
-        "Share the required documents securely through email or our online portal for quick processing."
-    },
-    {
-      number: "03",
-      title: "Processing & Verification",
-      description:
-        "Our professionals verify every document, prepare filings, and ensure complete legal compliance."
-    },
-    {
-      number: "04",
-      title: "Delivery & Ongoing Support",
-      description:
-        "Receive your completed registrations, filings, and reports along with continuous expert support."
-    }
-  ];
+
+const steps=[
+
+{
+number:"01",
+title:"Free Consultation",
+description:
+"Understand your requirements and choose the right service."
+},
+
+{
+number:"02",
+title:"Document Collection",
+description:
+"Share required documents securely for processing."
+},
+
+{
+number:"03",
+title:"Processing & Verification",
+description:
+"Our team verifies documents and completes compliance work."
+},
+
+{
+number:"04",
+title:"Delivery & Support",
+description:
+"Receive completed services with ongoing assistance."
+}
+
+];
 
 
-  return (
+return (
 
-    <section className="py-24 bg-white">
+<section
 
-      <div className="container-custom">
+className="
+py-16
 
+sm:py-20
 
-        <div className="max-w-3xl mx-auto text-center">
+bg-white
+"
 
-          <h2 className="section-title">
-            Simple Process
-          </h2>
-
-
-          <h3 className="mt-4 text-3xl font-bold text-slate-900">
-            Seamless Client Onboarding
-          </h3>
+>
 
 
-          <p className="section-description">
-            Getting started with Tasvihan is quick and hassle-free.
-            We guide you through every step from consultation to
-            successful completion.
-          </p>
+<div className="container-custom">
 
 
-        </div>
+<div
+
+className="
+max-w-3xl
+
+mx-auto
+
+text-center
+"
+
+>
 
 
+<span
 
-        <div className="relative mt-16">
+className="
+inline-flex
 
+rounded-full
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+bg-amber-100
 
+px-4
 
-            {
-              steps.map((step)=>(
+py-2
 
-                <div
-                  key={step.number}
-                  className="relative card p-8 border border-slate-100"
-                >
+text-sm
 
+font-semibold
 
-                  <div className="flex items-center justify-between mb-6">
+text-amber-700
+"
 
-                    <span className="text-5xl font-bold text-blue-100">
+>
 
-                      {step.number}
+Our Process
 
-                    </span>
-
-
-                    <div className="h-12 w-12 rounded-full bg-blue-700 text-white flex items-center justify-center font-bold">
-
-                      {step.number}
-
-                    </div>
-
-
-                  </div>
-
-
-
-                  <h3 className="text-xl font-bold text-slate-900">
-
-                    {step.title}
-
-                  </h3>
+</span>
 
 
 
-                  <p className="mt-4 text-slate-600 leading-7">
 
-                    {step.description}
+<h2
 
-                  </p>
+className="
+mt-5
+
+text-3xl
+
+sm:text-4xl
+
+font-bold
+
+text-slate-900
+"
+
+>
+
+Simple Client Onboarding
+
+</h2>
 
 
-                </div>
-
-              ))
-            }
 
 
-          </div>
+
+<p
+
+className="
+mt-4
+
+text-slate-600
+
+leading-7
+"
+
+>
+
+A simple and transparent process from
+consultation to successful completion.
+
+</p>
 
 
-        </div>
+
+</div>
 
 
-      </div>
 
 
-    </section>
 
-  );
+
+
+
+<div
+
+className="
+mt-10
+
+grid
+
+grid-cols-1
+
+sm:grid-cols-2
+
+lg:grid-cols-4
+
+gap-5
+"
+
+>
+
+
+{
+
+steps.map((step)=>(
+
+
+<div
+
+key={step.number}
+
+className="
+rounded-2xl
+
+border
+
+border-slate-100
+
+bg-white
+
+p-5
+
+shadow-sm
+
+transition
+
+hover:shadow-lg
+"
+
+>
+
+
+<div
+
+className="
+flex
+
+items-center
+
+justify-between
+"
+
+>
+
+
+<span
+
+className="
+text-4xl
+
+font-bold
+
+text-blue-100
+"
+
+>
+
+{step.number}
+
+</span>
+
+
+
+<div
+
+className="
+h-10
+
+w-10
+
+rounded-full
+
+bg-blue-700
+
+text-white
+
+flex
+
+items-center
+
+justify-center
+
+text-sm
+
+font-bold
+"
+
+>
+
+{step.number}
+
+</div>
+
+
+</div>
+
+
+
+
+
+<h3
+
+className="
+mt-5
+
+text-lg
+
+font-bold
+
+text-slate-900
+"
+
+>
+
+{step.title}
+
+</h3>
+
+
+
+
+<p
+
+className="
+mt-3
+
+text-sm
+
+leading-6
+
+text-slate-600
+"
+
+>
+
+{step.description}
+
+</p>
+
+
+
+</div>
+
+
+
+))
+
+}
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+);
+
 
 };
 

@@ -1,254 +1,822 @@
-import { Link } from "react-router-dom";
 import {
-  Calculator,
-  FileText,
-  Receipt,
-  Building2,
-  ShieldCheck,
-  BriefcaseBusiness
+Calculator,
+Receipt,
+FileText,
+Building2,
+ShieldCheck,
+BriefcaseBusiness
 } from "lucide-react";
+
+import { Link } from "react-router-dom";
+
+import SEO from "../components/common/SEO";
 
 
 const Services = () => {
 
 
-  const services = [
+const services = [
 
-    {
-      title: "Accounting Services",
-      description:
-        "Organized accounting support to help businesses maintain proper financial records and manage daily accounting requirements.",
-      icon: Calculator,
-      link: "/services/accounting"
-    },
+{
+title:"Accounting Services",
+description:
+"Organized accounting support to help businesses maintain accurate financial records and manage daily accounting requirements.",
+icon:Calculator,
+link:"/services/accounting"
+},
 
-    {
-      title: "GST Services",
-      description:
-        "Support for GST registration, filing requirements, documentation and compliance-related processes.",
-      icon: Receipt,
-      link: "/services/gst"
-    },
+{
+title:"GST Services",
+description:
+"Support for GST registration, filing requirements, documentation and compliance-related processes.",
+icon:Receipt,
+link:"/services/gst"
+},
 
-    {
-      title: "Income Tax Services",
-      description:
-        "Assistance with income tax documentation, filing support and understanding tax-related requirements.",
-      icon: FileText,
-      link: "/services/income-tax"
-    },
+{
+title:"Income Tax Services",
+description:
+"Assistance with income tax documentation, filing support and understanding tax-related requirements.",
+icon:FileText,
+link:"/services/income-tax"
+},
 
-    {
-      title: "Business Registration",
-      description:
-        "Guidance and support for entrepreneurs starting a new business and completing registration processes.",
-      icon: Building2,
-      link: "/services/company-registration"
-    },
+{
+title:"Business Registration",
+description:
+"Guidance and support for entrepreneurs starting a new business and completing registration processes.",
+icon:Building2,
+link:"/services/company-registration"
+},
 
-    {
-      title: "Compliance Services",
-      description:
-        "Support to help businesses maintain required documentation and compliance processes.",
-      icon: ShieldCheck,
-      link: "/services/compliance"
-    },
+{
+title:"Compliance Services",
+description:
+"Support to help businesses maintain required documentation and compliance processes.",
+icon:ShieldCheck,
+link:"/services/compliance"
+},
 
-    {
-      title: "Business Advisory",
-      description:
-        "Practical business guidance to help entrepreneurs understand processes and improve decision making.",
-      icon: BriefcaseBusiness,
-      link: "/services/business-advisory"
-    }
+{
+title:"Business Advisory",
+description:
+"Practical business guidance to help entrepreneurs understand processes and improve decision making.",
+icon:BriefcaseBusiness,
+link:"/services/business-advisory"
+}
 
-  ];
+];
 
 
 
-  return (
+return (
 
-    <>
+<>
 
+<SEO
+title="Business Services | Accounting GST Tax Registration | Tasvihan"
+description="Tasvihan provides accounting, GST, income tax, registration, compliance and business advisory services for startups and growing businesses."
+/>
 
-      {/* Hero */}
 
-      <section className="pt-36 pb-20 bg-gradient-to-b from-blue-50 to-white">
 
-        <div className="container-custom">
 
 
-          <div className="max-w-4xl">
+{/* ================= HERO ================= */}
 
 
-            <p className="text-blue-700 font-semibold">
-              Our Services
-            </p>
+<section
+className="
+pt-28
+sm:pt-32
+lg:pt-36
 
+pb-16
+sm:pb-20
 
-            <h1 className="mt-4 text-5xl font-bold text-slate-900 leading-tight">
+bg-gradient-to-b
+from-blue-50
+to-white
+"
+>
 
-              Tailored Business Services For Growing Businesses
 
-            </h1>
+<div className="container-custom">
 
 
-            <p className="mt-8 text-lg text-slate-600 leading-8">
+<div className="max-w-4xl">
 
-              Tasvihan Business Solutions provides accounting,
-              taxation, registration and compliance support
-              designed for startups, small businesses and
-              growing enterprises.
 
-            </p>
+<span
+className="
+inline-block
+rounded-full
+bg-amber-100
+px-4
+py-2
 
+text-sm
+font-semibold
 
-          </div>
+text-amber-700
+"
+>
 
+Our Services
 
-        </div>
+</span>
 
 
-      </section>
 
 
 
+<h1
+className="
+mt-5
 
+text-3xl
+sm:text-4xl
+lg:text-6xl
 
-      {/* Services List */}
+font-bold
 
-      <section className="py-24">
+leading-tight
 
+text-slate-900
+"
+>
 
-        <div className="container-custom">
+Complete Business Solutions For Growing Businesses
 
+</h1>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
 
-            {
-              services.map((service)=>{
 
 
-                const Icon = service.icon;
+<p
+className="
+mt-6
+sm:mt-8
 
+text-base
+sm:text-lg
 
-                return (
+leading-7
+sm:leading-8
 
-                  <div
-                    key={service.title}
-                    className="card p-8 border border-slate-100"
-                  >
+text-slate-600
+"
+>
 
+Tasvihan Business Solutions provides reliable accounting,
+taxation, registration and compliance support to help
+startups, small businesses and growing enterprises
+manage their business requirements effectively.
 
-                    <div className="h-14 w-14 rounded-2xl bg-blue-100 flex items-center justify-center">
+</p>
 
-                      <Icon
-                        size={28}
-                        className="text-blue-700"
-                      />
 
-                    </div>
+</div>
 
 
+</div>
 
-                    <h2 className="mt-6 text-2xl font-bold text-slate-900">
 
-                      {service.title}
+</section>
 
-                    </h2>
 
 
 
-                    <p className="mt-4 text-slate-600 leading-7">
 
-                      {service.description}
 
-                    </p>
 
 
 
+{/* ================= INTRO ================= */}
 
-                    <Link
-                      to={service.link}
-                      className="inline-block mt-6 text-blue-700 font-semibold hover:text-blue-900"
-                    >
 
-                      Explore Service →
 
-                    </Link>
+<section
+className="
+py-16
+sm:py-20
+lg:py-24
 
+bg-white
+"
+>
 
-                  </div>
 
-                );
+<div className="container-custom">
 
 
-              })
-            }
+<div
+className="
+grid
 
+grid-cols-1
 
-          </div>
+lg:grid-cols-2
 
+gap-10
 
-        </div>
+lg:gap-16
 
+items-center
+"
+>
 
-      </section>
 
+<div>
 
 
+<h2
+className="
+text-3xl
+sm:text-4xl
 
+font-bold
 
-      {/* CTA */}
+text-slate-900
+"
+>
 
-      <section className="pb-24">
+Helping Businesses Handle Financial Responsibilities
 
+</h2>
 
-        <div className="container-custom">
 
 
-          <div className="rounded-3xl bg-blue-700 p-12 text-center">
+<p
+className="
+mt-5
 
+text-slate-600
 
-            <h2 className="text-4xl font-bold text-white">
+leading-7
+sm:leading-8
+"
+>
 
-              Need Help Choosing The Right Service?
+Managing accounting, taxation and compliance activities
+can be challenging for business owners. Our services are
+designed to simplify these processes with proper guidance
+and structured support.
 
-            </h2>
+</p>
 
 
-            <p className="mt-5 text-blue-100 text-lg">
 
-              Contact us and we will understand your requirements
-              and guide you with suitable solutions.
 
-            </p>
+<p
+className="
+mt-4
 
+text-slate-600
 
-            <Link
-              to="/contact"
-              className="inline-block mt-8 rounded-xl bg-white px-8 py-4 font-semibold text-blue-700"
-            >
+leading-7
+sm:leading-8
+"
+>
 
-              Contact Us
+We focus on accuracy, transparency and practical solutions
+that help businesses maintain smooth operations.
 
-            </Link>
+</p>
 
 
-          </div>
+</div>
 
 
-        </div>
 
 
-      </section>
 
 
 
-    </>
+<div
+className="
+rounded-3xl
 
-  );
+bg-slate-50
+
+p-6
+sm:p-8
+lg:p-10
+
+border
+
+border-slate-100
+"
+>
+
+
+<h3
+className="
+text-xl
+sm:text-2xl
+
+font-bold
+
+text-slate-900
+"
+>
+
+Our Service Approach
+
+</h3>
+
+
+
+
+<ul
+className="
+mt-6
+
+space-y-5
+"
+>
+
+
+<li
+className="
+flex
+
+gap-3
+
+items-start
+"
+>
+
+<ShieldCheck
+className="
+text-blue-700
+shrink-0
+"
+/>
+
+<span className="text-slate-600">
+
+Clear and transparent communication
+
+</span>
+
+
+</li>
+
+
+
+
+<li
+className="
+flex
+
+gap-3
+
+items-start
+"
+>
+
+<ShieldCheck
+className="
+text-blue-700
+shrink-0
+"
+/>
+
+<span className="text-slate-600">
+
+Organized handling of documents and processes
+
+</span>
+
+
+</li>
+
+
+
+
+
+<li
+className="
+flex
+
+gap-3
+
+items-start
+"
+>
+
+<ShieldCheck
+className="
+text-blue-700
+shrink-0
+"
+/>
+
+<span className="text-slate-600">
+
+Reliable support based on business needs
+
+</span>
+
+
+</li>
+
+
+
+</ul>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+{/* ================= SERVICES CARDS ================= */}
+
+
+
+<section
+className="
+py-16
+sm:py-20
+lg:py-24
+
+bg-slate-50
+"
+>
+
+
+<div className="container-custom">
+
+
+
+
+
+<div
+className="
+text-center
+max-w-3xl
+mx-auto
+"
+>
+
+
+<span
+className="
+inline-block
+
+rounded-full
+
+bg-amber-100
+
+px-4
+
+py-2
+
+text-sm
+
+font-semibold
+
+text-amber-700
+"
+>
+
+What We Offer
+
+</span>
+
+
+
+
+<h2
+className="
+mt-5
+
+text-3xl
+sm:text-4xl
+
+font-bold
+
+text-slate-900
+"
+>
+
+Professional Services Designed For Your Business
+
+</h2>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div
+className="
+mt-12
+
+grid
+
+grid-cols-1
+
+md:grid-cols-2
+
+lg:grid-cols-3
+
+gap-6
+
+lg:gap-8
+"
+>
+
+
+{
+services.map((service)=>{
+
+
+const Icon = service.icon;
+
+
+return (
+
+<div
+
+key={service.title}
+
+className="
+card
+
+p-6
+
+sm:p-8
+"
+
+>
+
+
+<div
+className="
+h-14
+w-14
+
+rounded-2xl
+
+bg-amber-100
+
+flex
+
+items-center
+
+justify-center
+
+text-amber-600
+"
+>
+
+<Icon size={30}/>
+
+</div>
+
+
+
+
+
+<h3
+className="
+mt-6
+
+text-xl
+sm:text-2xl
+
+font-bold
+
+text-slate-900
+"
+>
+
+{service.title}
+
+</h3>
+
+
+
+
+
+<p
+className="
+mt-4
+
+text-slate-600
+
+leading-7
+"
+>
+
+{service.description}
+
+</p>
+
+
+
+
+<Link
+
+to={service.link}
+
+className="
+inline-flex
+
+mt-6
+
+font-semibold
+
+text-blue-700
+
+hover:text-amber-600
+
+transition
+"
+
+>
+
+Explore Service →
+
+</Link>
+
+
+
+</div>
+
+);
+
+
+})
+
+}
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+{/* ================= CTA ================= */}
+
+
+
+<section
+className="
+py-16
+sm:py-20
+"
+>
+
+
+<div className="container-custom">
+
+
+<div
+className="
+rounded-3xl
+
+bg-blue-700
+
+p-6
+
+sm:p-10
+
+lg:p-12
+
+text-center
+"
+>
+
+
+<h2
+className="
+text-3xl
+
+sm:text-4xl
+
+font-bold
+
+text-white
+"
+>
+
+Need Help Choosing The Right Service?
+
+</h2>
+
+
+
+
+<p
+className="
+mt-4
+
+text-blue-100
+
+text-base
+
+sm:text-lg
+"
+>
+
+Contact Tasvihan Business Solutions and understand
+the right support for your business requirements.
+
+</p>
+
+
+
+
+
+<Link
+
+to="/contact"
+
+className="
+inline-flex
+
+mt-8
+
+rounded-xl
+
+bg-amber-500
+
+px-7
+
+py-3
+
+sm:px-8
+
+sm:py-4
+
+font-semibold
+
+text-white
+
+transition
+
+hover:bg-amber-600
+"
+
+>
+
+Contact Us
+
+</Link>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</>
+
+);
 
 };
 

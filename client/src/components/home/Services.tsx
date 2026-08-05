@@ -1,11 +1,13 @@
 import {
-  BriefcaseBusiness,
-  Landmark,
-  Receipt,
-  Building2,
-  FileCheck,
-  Calculator
+    Calculator,
+    FileText,
+    Landmark,
+    Building2,
+    ShieldCheck,
+    BriefcaseBusiness
 } from "lucide-react";
+
+import { Link } from "react-router-dom";
 
 import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
@@ -14,187 +16,295 @@ import SectionTitle from "../ui/SectionTitle";
 const Services = () => {
 
 
-  const services = [
+const services = [
 
     {
-      title: "Accounting",
-      icon: <Calculator size={34} />
+        icon:<Calculator size={32}/>,
+        title:"Accounting Services",
+        text:"Professional bookkeeping, financial reporting and accounting support for businesses.",
+        link:"/services/accounting"
     },
 
-    {
-      title: "GST Services",
-      icon: <Receipt size={34} />
-    },
 
     {
-      title: "Income Tax",
-      icon: <Landmark size={34} />
+        icon:<FileText size={32}/>,
+        title:"GST Services",
+        text:"Complete GST registration, filing and compliance solutions.",
+        link:"/services/gst"
     },
 
-    {
-      title: "Business Registration",
-      icon: <Building2 size={34} />
-    },
 
     {
-      title: "Compliance",
-      icon: <FileCheck size={34} />
+        icon:<Landmark size={32}/>,
+        title:"Income Tax",
+        text:"Tax planning, filing and advisory services for individuals and businesses.",
+        link:"/services/income-tax"
     },
 
+
     {
-      title: "Business Advisory",
-      icon: <BriefcaseBusiness size={34} />
+        icon:<Building2 size={32}/>,
+        title:"Company Registration",
+        text:"Complete assistance for startups and companies during registration.",
+        link:"/services/company-registration"
+    },
+
+
+    {
+        icon:<ShieldCheck size={32}/>,
+        title:"Compliance Support",
+        text:"Stay compliant with regular legal and regulatory requirements.",
+        link:"/services/compliance"
+    },
+
+
+    {
+        icon:<BriefcaseBusiness size={32}/>,
+        title:"Business Consulting",
+        text:"Strategic guidance to help businesses grow efficiently.",
+        link:"/services/business-advisory"
     }
 
-  ];
+];
 
 
 
-  return (
 
-    <section className="py-28 bg-slate-50">
 
+return (
 
-      <Container>
+<section
+className="
+bg-slate-50
+py-16
+sm:py-20
+lg:py-24
+"
+>
 
 
-        <SectionTitle
+<Container>
 
-          badge="Services"
 
-          title="Tailored Business Services"
 
-          subtitle="Comprehensive financial and legal services for startups, SMEs and enterprises."
+<SectionTitle
 
-        />
+badge="Our Services"
 
+title="Complete Business Solutions"
 
+subtitle="Reliable accounting, taxation and compliance services designed for growing businesses."
 
-        <div className="
-          grid 
-          md:grid-cols-2 
-          lg:grid-cols-3 
-          gap-8 
-          mt-16
-        ">
+/>
 
 
-          {
-            services.map((item)=>(
 
 
-              <div
 
-                key={item.title}
+<div
 
-                className="
-                group
-                cursor-pointer
-                bg-white
-                rounded-3xl
-                p-8
-                border
-                border-slate-100
-                transition-all
-                duration-300
-                hover:-translate-y-3
-                hover:shadow-2xl
-                "
+className="
+mt-12
+grid
+grid-cols-1
+sm:grid-cols-2
+lg:grid-cols-3
+gap-6
+lg:gap-8
+"
 
-              >
+>
 
 
+{
+services.map((service)=>(
 
-                {/* Icon */}
 
-                <div
+<Link
 
-                  className="
-                  w-16
-                  h-16
-                  rounded-2xl
-                  bg-blue-100
-                  flex
-                  items-center
-                  justify-center
-                  text-blue-700
-                  transition-all
-                  duration-300
-                  group-hover:bg-blue-700
-                  group-hover:text-white
-                  group-hover:scale-110
-                  "
+to={service.link}
 
-                >
+key={service.title}
 
-                  {item.icon}
+className="
+group
+"
 
+>
 
-                </div>
 
 
+<div
 
+className="
+rounded-3xl
+bg-white
+border
+border-slate-100
 
-                {/* Title */}
+p-6
 
-                <h3
+sm:p-8
 
-                  className="
-                  mt-8
-                  text-2xl
-                  font-semibold
-                  text-slate-900
-                  transition
-                  duration-300
-                  group-hover:text-blue-700
-                  "
+shadow-sm
 
-                >
+transition
+duration-300
 
-                  {item.title}
+hover:-translate-y-2
 
+hover:shadow-xl
 
-                </h3>
+h-full
 
+"
 
+>
 
 
-                {/* Description */}
 
-                <p
 
-                  className="
-                  mt-4
-                  text-slate-600
-                  leading-8
-                  "
 
-                >
+<div
 
-                  Professional end-to-end support tailored for your business needs.
+className="
+flex
+h-14
+w-14
 
+sm:h-16
+sm:w-16
 
-                </p>
+items-center
+justify-center
 
+rounded-2xl
 
+bg-amber-100
 
+text-amber-600
 
-              </div>
+transition
 
+group-hover:bg-blue-100
 
-            ))
-          }
+group-hover:text-blue-700
 
+"
 
-        </div>
+>
 
+{service.icon}
 
-      </Container>
 
+</div>
 
-    </section>
 
-  );
+
+
+
+
+
+<h3
+
+className="
+mt-6
+
+text-xl
+font-semibold
+text-slate-900
+
+sm:text-2xl
+
+group-hover:text-blue-700
+
+transition
+
+"
+
+>
+
+{service.title}
+
+
+</h3>
+
+
+
+
+
+
+<p
+
+className="
+mt-4
+
+text-sm
+
+leading-7
+
+text-slate-600
+
+sm:text-base
+
+sm:leading-8
+
+"
+
+>
+
+{service.text}
+
+
+</p>
+
+
+
+
+
+<div
+
+className="
+mt-6
+text-sm
+font-semibold
+text-blue-700
+"
+
+>
+
+Learn More →
+
+</div>
+
+
+
+</div>
+
+
+
+</Link>
+
+
+))
+}
+
+
+
+</div>
+
+
+
+
+
+</Container>
+
+
+</section>
+
+
+);
+
 
 };
 

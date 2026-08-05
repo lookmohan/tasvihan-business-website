@@ -13,7 +13,7 @@ const Home = () => {
 
 return (
 
-<>
+<div>
 
 <Hero />
 
@@ -33,10 +33,11 @@ return (
 
 <CTA />
 
-</>
+</div>
 
 );
 
 };
+
 
 export default Home;

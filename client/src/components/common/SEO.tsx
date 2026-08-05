@@ -1,28 +1,35 @@
 import { Helmet } from "react-helmet-async";
 
 
-interface SEOProps {
+interface SEOProps{
 
-  title:string;
+title:string;
 
-  description:string;
+description:string;
+
+keywords?:string;
 
 }
 
 
-const SEO = ({
+
+export default function SEO({
 title,
-description
-}:SEOProps)=>{
+description,
+keywords
+}:SEOProps){
 
 
-return (
+
+return(
 
 <Helmet>
+
 
 <title>
 {title}
 </title>
+
 
 
 <meta
@@ -31,11 +38,44 @@ content={description}
 />
 
 
+
+{
+keywords &&
+
+<meta
+name="keywords"
+content={keywords}
+/>
+
+}
+
+
+
+<meta
+property="og:title"
+content={title}
+/>
+
+
+
+<meta
+property="og:description"
+content={description}
+/>
+
+
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+/>
+
+
+
 </Helmet>
 
-);
 
-};
+)
 
 
-export default SEO;
+}

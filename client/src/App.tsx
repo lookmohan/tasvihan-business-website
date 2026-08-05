@@ -1,11 +1,11 @@
 import {
-  Routes,
-  Route,
-  useLocation
+Routes,
+Route,
+useLocation
 } from "react-router-dom";
 
 import {
-  AnimatePresence
+AnimatePresence
 } from "framer-motion";
 
 
@@ -42,7 +42,6 @@ return (
 
 <>
 
-{/* Scroll page to top after route change */}
 <ScrollToTop />
 
 
@@ -68,6 +67,7 @@ element={
 />
 
 
+
 <Route
 path="/about"
 element={
@@ -76,6 +76,7 @@ element={
 </PageTransition>
 }
 />
+
 
 
 <Route
@@ -88,6 +89,7 @@ element={
 />
 
 
+
 <Route
 path="/industries"
 element={
@@ -96,6 +98,7 @@ element={
 </PageTransition>
 }
 />
+
 
 
 <Route
@@ -108,6 +111,7 @@ element={
 />
 
 
+
 <Route
 path="/faq"
 element={
@@ -116,6 +120,7 @@ element={
 </PageTransition>
 }
 />
+
 
 
 <Route
@@ -132,6 +137,7 @@ element={
 {/* SERVICE PAGES */}
 
 
+
 <Route
 path="/services/accounting"
 element={
@@ -140,6 +146,7 @@ element={
 </PageTransition>
 }
 />
+
 
 
 <Route
@@ -152,6 +159,7 @@ element={
 />
 
 
+
 <Route
 path="/services/income-tax"
 element={
@@ -160,6 +168,7 @@ element={
 </PageTransition>
 }
 />
+
 
 
 <Route
@@ -172,6 +181,7 @@ element={
 />
 
 
+
 <Route
 path="/services/compliance"
 element={
@@ -182,6 +192,7 @@ element={
 />
 
 
+
 <Route
 path="/services/business-advisory"
 element={
@@ -190,6 +201,7 @@ element={
 </PageTransition>
 }
 />
+
 
 
 </Route>

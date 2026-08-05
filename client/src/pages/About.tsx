@@ -1,359 +1,874 @@
-import { Target, Eye, ShieldCheck } from "lucide-react";
+import {
+    Target,
+    Eye,
+    ShieldCheck
+} from "lucide-react";
+
 import { Link } from "react-router-dom";
+
 import SEO from "../components/common/SEO";
+
 
 
 const About = () => {
 
-  return (
 
-    <>
+return (
 
-      <SEO
-        title="About Tasvihan Business Solutions | Business Consulting Chennai"
-        description="Learn about Tasvihan Business Solutions, providing accounting, taxation, GST, registration and compliance support for startups and growing businesses."
-      />
+<>
 
 
-      {/* Hero Section */}
+<SEO
+title="About Tasvihan Business Solutions | Business Consulting Chennai"
+description="Learn about Tasvihan Business Solutions, providing accounting, taxation, GST, registration and compliance support for startups and growing businesses."
+/>
 
-      <section className="pt-36 pb-20 bg-gradient-to-b from-blue-50 to-white">
 
-        <div className="container-custom">
 
-          <div className="max-w-4xl">
 
-            <p className="text-blue-700 font-semibold mb-4">
-              About Tasvihan
-            </p>
 
+{/* HERO */}
 
-            <h1 className="text-5xl font-bold text-slate-900 leading-tight">
+<section
 
-              Simplifying Accounting, Taxation and Business Compliance
-              for Growing Businesses
+className="
+pt-28
+sm:pt-32
+lg:pt-36
 
-            </h1>
+pb-16
+sm:pb-20
 
+bg-gradient-to-b
+from-blue-50
+to-white
+"
 
-            <p className="mt-8 text-lg text-slate-600 leading-8">
+>
 
-              Tasvihan Business Solutions helps startups, small businesses,
-              and growing enterprises manage their accounting, taxation,
-              registration, and compliance requirements with simple and
-              practical solutions.
 
-            </p>
+<div className="container-custom">
 
 
-          </div>
+<div className="max-w-4xl">
 
-        </div>
 
-      </section>
+<span
 
+className="
+inline-block
 
+rounded-full
 
+bg-amber-100
 
+px-4
+py-2
 
-      {/* About Content */}
+text-sm
 
-      <section className="py-24 bg-white">
+font-semibold
 
-        <div className="container-custom">
+text-amber-700
+"
 
+>
 
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+About Tasvihan
 
+</span>
 
-            <div>
 
 
-              <h2 className="text-4xl font-bold text-slate-900">
 
-                Helping Businesses Manage Their Financial Needs
+<h1
 
-              </h2>
+className="
+mt-5
 
+text-3xl
 
-              <p className="mt-6 text-slate-600 leading-8">
+sm:text-4xl
 
-                Managing financial records, tax requirements, and business
-                compliance can be challenging for entrepreneurs. Tasvihan
-                provides support that helps business owners handle these
-                essential processes efficiently.
+lg:text-6xl
 
-              </p>
+font-bold
 
+leading-tight
 
+text-slate-900
+"
 
-              <p className="mt-5 text-slate-600 leading-8">
+>
 
-                Our focus is to provide clear guidance, organized processes,
-                and dependable support based on each business requirement.
+Simplifying Accounting, Taxation and Business Compliance
+for Growing Businesses
 
-              </p>
+</h1>
 
 
-            </div>
 
 
 
+<p
 
+className="
+mt-6
 
-            <div className="rounded-3xl bg-slate-50 p-10 border border-slate-100">
+sm:mt-8
 
+text-base
 
-              <h3 className="text-2xl font-bold text-slate-900">
+sm:text-lg
 
-                Our Approach
+leading-7
 
-              </h3>
+sm:leading-8
 
+text-slate-600
+"
 
+>
 
-              <ul className="mt-6 space-y-5">
+Tasvihan Business Solutions helps startups, small businesses,
+and growing enterprises manage their accounting, taxation,
+registration, and compliance requirements with simple and
+practical solutions.
 
+</p>
 
-                <li className="flex gap-3">
 
-                  <ShieldCheck className="text-blue-700"/>
 
-                  <span className="text-slate-600">
+</div>
 
-                    Transparent and structured business support
 
-                  </span>
+</div>
 
-                </li>
 
+</section>
 
 
-                <li className="flex gap-3">
 
-                  <ShieldCheck className="text-blue-700"/>
 
-                  <span className="text-slate-600">
 
-                    Simple solutions for complex compliance needs
 
-                  </span>
 
-                </li>
 
+{/* ABOUT CONTENT */}
 
 
 
-                <li className="flex gap-3">
+<section
 
-                  <ShieldCheck className="text-blue-700"/>
+className="
+py-16
 
-                  <span className="text-slate-600">
+sm:py-20
 
-                    Focus on accuracy and timely assistance
+lg:py-24
 
-                  </span>
+bg-white
+"
 
-                </li>
+>
 
 
-              </ul>
+<div className="container-custom">
 
 
-            </div>
+<div
 
+className="
+grid
 
-          </div>
+grid-cols-1
 
+lg:grid-cols-2
 
-        </div>
+gap-10
 
-      </section>
+lg:gap-16
 
+items-center
+"
 
+>
 
 
 
 
-      {/* Mission Vision Values */}
+<div>
 
-      <section className="py-24 bg-slate-50">
 
+<h2
 
-        <div className="container-custom">
+className="
+text-3xl
 
+sm:text-4xl
 
-          <div className="grid md:grid-cols-3 gap-8">
+font-bold
 
+text-slate-900
 
+"
 
-            {/* Mission */}
+>
 
-            <div className="card p-8">
+Helping Businesses Manage Their Financial Needs
 
+</h2>
 
-              <Target
-                className="text-blue-700"
-                size={40}
-              />
 
 
-              <h3 className="mt-6 text-2xl font-bold text-slate-900">
 
-                Mission
 
-              </h3>
+<p
 
+className="
+mt-5
 
+text-slate-600
 
-              <p className="mt-4 text-slate-600 leading-7">
+leading-7
 
-                To provide accessible and reliable accounting,
-                taxation, and business support services for
-                startups and growing businesses.
+sm:leading-8
 
-              </p>
+"
 
+>
 
-            </div>
+Managing financial records, tax requirements, and business
+compliance can be challenging for entrepreneurs. Tasvihan
+provides support that helps business owners handle these
+essential processes efficiently.
 
+</p>
 
 
 
 
-            {/* Vision */}
 
-            <div className="card p-8">
+<p
 
+className="
+mt-4
 
-              <Eye
-                className="text-blue-700"
-                size={40}
-              />
+text-slate-600
 
+leading-7
 
+sm:leading-8
 
-              <h3 className="mt-6 text-2xl font-bold text-slate-900">
+"
 
-                Vision
+>
 
-              </h3>
+Our focus is to provide clear guidance, organized processes,
+and dependable support based on each business requirement.
 
+</p>
 
 
-              <p className="mt-4 text-slate-600 leading-7">
 
-                To become a dependable business support partner
-                helping entrepreneurs manage their financial
-                and compliance responsibilities.
+</div>
 
-              </p>
 
 
-            </div>
 
 
 
 
 
-            {/* Values */}
 
-            <div className="card p-8">
+<div
 
+className="
+rounded-3xl
 
-              <ShieldCheck
-                className="text-blue-700"
-                size={40}
-              />
+bg-slate-50
 
+p-6
 
+sm:p-8
 
-              <h3 className="mt-6 text-2xl font-bold text-slate-900">
+lg:p-10
 
-                Values
+border
 
-              </h3>
+border-slate-100
 
+"
 
+>
 
-              <p className="mt-4 text-slate-600 leading-7">
 
-                Integrity, transparency, responsibility, and
-                commitment towards providing quality support.
 
-              </p>
+<h3
 
+className="
+text-xl
 
-            </div>
+sm:text-2xl
 
+font-bold
 
+text-slate-900
 
-          </div>
+"
 
+>
 
-        </div>
+Our Approach
 
+</h3>
 
-      </section>
 
 
 
 
+<ul
 
+className="
+mt-6
 
-      {/* CTA */}
+space-y-5
 
-      <section className="py-20">
+"
 
+>
 
-        <div className="container-custom">
 
+<li className="flex gap-3 items-start">
 
-          <div className="rounded-3xl bg-blue-700 p-12 text-center">
 
+<ShieldCheck
 
-            <h2 className="text-4xl font-bold text-white">
+className="
+text-blue-700
+shrink-0
+"
 
-              Need Support For Your Business?
+/>
 
-            </h2>
 
 
+<span className="text-slate-600">
 
-            <p className="mt-5 text-blue-100 text-lg">
+Transparent and structured business support
 
-              Connect with Tasvihan Business Solutions for
-              accounting, taxation, and compliance assistance.
+</span>
 
-            </p>
 
+</li>
 
 
 
-            <Link
-              to="/contact"
-              className="inline-block mt-8 rounded-xl bg-white px-8 py-4 font-semibold text-blue-700"
-            >
 
-              Contact Us
 
-            </Link>
 
+<li className="flex gap-3 items-start">
 
 
-          </div>
+<ShieldCheck
 
+className="
+text-blue-700
+shrink-0
+"
 
-        </div>
+/>
 
 
-      </section>
 
+<span className="text-slate-600">
 
+Simple solutions for complex compliance needs
 
-    </>
+</span>
 
-  );
+
+</li>
+
+
+
+
+
+
+<li className="flex gap-3 items-start">
+
+
+<ShieldCheck
+
+className="
+text-blue-700
+shrink-0
+"
+
+/>
+
+
+
+<span className="text-slate-600">
+
+Focus on accuracy and timely assistance
+
+</span>
+
+
+</li>
+
+
+
+</ul>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+{/* MISSION VISION VALUES */}
+
+
+
+<section
+
+className="
+py-16
+
+sm:py-20
+
+lg:py-24
+
+bg-slate-50
+
+"
+
+>
+
+
+<div className="container-custom">
+
+
+
+
+
+<div
+
+className="
+grid
+
+grid-cols-1
+
+md:grid-cols-3
+
+gap-6
+
+lg:gap-8
+
+"
+
+>
+
+
+
+
+
+
+{/* CARD */}
+
+
+<div
+
+className="
+card
+
+p-6
+
+sm:p-8
+
+"
+
+>
+
+
+<div
+
+className="
+h-14
+w-14
+
+rounded-2xl
+
+bg-amber-100
+
+flex
+
+items-center
+
+justify-center
+
+text-amber-600
+
+"
+
+>
+
+<Target size={32}/>
+
+
+</div>
+
+
+
+
+
+<h3
+
+className="
+mt-6
+
+text-xl
+
+sm:text-2xl
+
+font-bold
+
+text-slate-900
+
+"
+
+>
+
+Mission
+
+</h3>
+
+
+
+
+
+<p
+
+className="
+mt-4
+
+text-slate-600
+
+leading-7
+
+"
+
+>
+
+To provide accessible and reliable accounting,
+taxation, and business support services for
+startups and growing businesses.
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div className="card p-6 sm:p-8">
+
+
+<div
+
+className="
+h-14
+w-14
+
+rounded-2xl
+
+bg-amber-100
+
+flex
+
+items-center
+
+justify-center
+
+text-amber-600
+
+"
+
+>
+
+<Eye size={32}/>
+
+</div>
+
+
+
+
+<h3 className="mt-6 text-xl sm:text-2xl font-bold text-slate-900">
+
+Vision
+
+</h3>
+
+
+
+<p className="mt-4 text-slate-600 leading-7">
+
+To become a dependable business support partner
+helping entrepreneurs manage their financial
+and compliance responsibilities.
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div className="card p-6 sm:p-8">
+
+
+<div
+
+className="
+h-14
+w-14
+
+rounded-2xl
+
+bg-amber-100
+
+flex
+
+items-center
+
+justify-center
+
+text-amber-600
+
+"
+
+>
+
+
+<ShieldCheck size={32}/>
+
+
+</div>
+
+
+
+
+<h3 className="mt-6 text-xl sm:text-2xl font-bold text-slate-900">
+
+Values
+
+</h3>
+
+
+
+
+<p className="mt-4 text-slate-600 leading-7">
+
+Integrity, transparency, responsibility, and
+commitment towards providing quality support.
+
+</p>
+
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+{/* CTA */}
+
+
+
+<section
+
+className="
+py-16
+
+sm:py-20
+
+"
+
+>
+
+
+<div className="container-custom">
+
+
+<div
+
+className="
+rounded-3xl
+
+bg-blue-700
+
+p-6
+
+sm:p-10
+
+lg:p-12
+
+text-center
+
+"
+
+>
+
+
+<h2
+
+className="
+text-3xl
+
+sm:text-4xl
+
+font-bold
+
+text-white
+
+"
+
+>
+
+Need Support For Your Business?
+
+</h2>
+
+
+
+<p
+
+className="
+mt-4
+
+text-blue-100
+
+text-base
+
+sm:text-lg
+
+"
+
+>
+
+Connect with Tasvihan Business Solutions for
+accounting, taxation, and compliance assistance.
+
+</p>
+
+
+
+
+
+<Link
+
+to="/contact"
+
+className="
+inline-flex
+
+mt-8
+
+rounded-xl
+
+bg-amber-500
+
+px-7
+
+py-3
+
+sm:px-8
+
+sm:py-4
+
+font-semibold
+
+text-white
+
+transition
+
+hover:bg-amber-600
+
+"
+
+>
+
+Contact Us
+
+</Link>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</>
+
+);
+
 
 };
 

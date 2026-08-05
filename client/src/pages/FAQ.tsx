@@ -6,250 +6,397 @@ import { Link } from "react-router-dom";
 const FAQ = () => {
 
 
-  const [active, setActive] = useState<number | null>(null);
+const [active,setActive] = useState<number | null>(null);
 
 
 
-  const faqs = [
+const faqs = [
 
-    {
-      question:
-      "What services does Tasvihan Business Solutions provide?",
+{
+question:
+"What services does Tasvihan Business Solutions provide?",
 
-      answer:
-      "Tasvihan provides accounting support, GST services, income tax assistance, business registration guidance, compliance support and business advisory services for startups and growing businesses."
-    },
+answer:
+"Tasvihan provides accounting support, GST services, income tax assistance, business registration guidance, compliance support and business advisory services for startups and growing businesses."
+},
 
 
-    {
-      question:
-      "Who can use Tasvihan services?",
+{
+question:
+"Who can use Tasvihan services?",
 
-      answer:
-      "Our services are suitable for startups, small businesses, entrepreneurs and growing organizations that need support with accounting, taxation and business processes."
-    },
+answer:
+"Our services are suitable for startups, small businesses, entrepreneurs and growing organizations that need support with accounting, taxation and business processes."
+},
 
 
-    {
-      question:
-      "Do you provide online consultation?",
+{
+question:
+"Do you provide online consultation?",
 
-      answer:
-      "Yes, we provide consultation support based on business requirements through online communication channels."
-    },
+answer:
+"Yes, we provide consultation support based on business requirements through online communication channels."
+},
 
 
-    {
-      question:
-      "What documents are required for business services?",
+{
+question:
+"What documents are required for business services?",
 
-      answer:
-      "Required documents depend on the service selected. After understanding your requirement, we will guide you with the necessary information and documentation."
-    },
+answer:
+"Required documents depend on the selected service. After understanding your requirement, we will guide you with the necessary information."
+},
 
 
-    {
-      question:
-      "How can I get started with Tasvihan?",
+{
+question:
+"How can I get started with Tasvihan?",
 
-      answer:
-      "You can contact us through phone, email or the contact form. Our team will understand your requirement and guide you through the next steps."
-    },
+answer:
+"You can contact us through phone, email or our contact form. Our team will understand your requirement and guide you."
+},
 
 
-    {
-      question:
-      "Does Tasvihan support new startups?",
+{
+question:
+"Does Tasvihan support new startups?",
 
-      answer:
-      "Yes, we focus on helping startups and small businesses understand accounting, compliance and business support requirements."
-    }
+answer:
+"Yes, we help startups and small businesses understand accounting, compliance and business support requirements."
+}
 
+];
 
-  ];
 
 
 
-  return (
+return (
 
-    <>
+<>
 
 
-      {/* Hero */}
+{/* HERO */}
 
-      <section className="pt-36 pb-20 bg-gradient-to-b from-blue-50 to-white">
+<section
+className="
+pt-28
+sm:pt-32
+lg:pt-36
+pb-16
+sm:pb-20
+bg-gradient-to-b
+from-blue-50
+to-white
+"
+>
 
 
-        <div className="container-custom">
+<div className="container-custom">
 
 
-          <p className="text-blue-700 font-semibold">
-            Frequently Asked Questions
-          </p>
+<span
+className="
+inline-block
+rounded-full
+bg-amber-100
+px-4
+py-2
+text-sm
+font-semibold
+text-amber-700
+"
+>
 
+Frequently Asked Questions
 
-          <h1 className="mt-4 text-5xl font-bold text-slate-900">
+</span>
 
-            Everything You Need To Know About Our Services
 
-          </h1>
 
+<h1
+className="
+mt-5
+max-w-4xl
+text-3xl
+sm:text-4xl
+lg:text-6xl
+font-bold
+leading-tight
+text-slate-900
+"
+>
 
-          <p className="mt-8 max-w-3xl text-lg text-slate-600 leading-8">
+Everything You Need To Know
+About Our Services
 
-            Find answers to common questions about
-            accounting, taxation, compliance and business
-            support services provided by Tasvihan.
+</h1>
 
-          </p>
 
 
-        </div>
+<p
+className="
+mt-6
+max-w-3xl
+text-base
+sm:text-lg
+leading-7
+sm:leading-8
+text-slate-600
+"
+>
 
+Find answers to common questions about
+accounting, taxation, compliance and business
+support services provided by Tasvihan.
 
-      </section>
+</p>
 
 
+</div>
 
 
+</section>
 
 
 
-      {/* FAQ */}
 
-      <section className="py-24">
 
 
-        <div className="container-custom max-w-4xl">
 
 
-          <div className="space-y-5">
+{/* FAQ LIST */}
 
 
-          {
-            faqs.map((faq,index)=>(
+<section
+className="
+py-16
+sm:py-20
+lg:py-24
+"
+>
 
 
-              <div
-                key={index}
-                className="rounded-2xl border border-slate-200 bg-white overflow-hidden"
-              >
+<div
+className="
+container-custom
+max-w-4xl
+"
+>
 
 
+<div className="space-y-5">
 
-                <button
-                  onClick={()=>setActive(
-                    active===index ? null : index
-                  )}
-                  className="w-full flex items-center justify-between p-6 text-left"
-                >
 
+{
+faqs.map((faq,index)=>(
 
-                  <span className="font-semibold text-lg text-slate-900">
 
-                    {faq.question}
+<div
+key={index}
+className="
+rounded-2xl
+border
+border-slate-200
+bg-white
+overflow-hidden
+transition
+hover:shadow-lg
+"
+>
 
-                  </span>
 
+<button
 
+onClick={()=>setActive(
+active===index ? null : index
+)}
 
-                  {
-                    active===index
-                    ?
-                    <Minus className="text-blue-700"/>
-                    :
-                    <Plus className="text-blue-700"/>
-                  }
+className="
+w-full
+flex
+items-center
+justify-between
+gap-5
+p-5
+sm:p-6
+text-left
+"
 
+>
 
-                </button>
 
+<span
+className="
+text-sm
+sm:text-lg
+font-semibold
+text-slate-900
+"
+>
 
+{faq.question}
 
+</span>
 
-                {
-                  active===index && (
 
-                    <div className="px-6 pb-6 text-slate-600 leading-7">
 
-                      {faq.answer}
+{
+active===index
+?
+<Minus
+className="text-amber-500 shrink-0"
+/>
+:
+<Plus
+className="text-amber-500 shrink-0"
+/>
+}
 
-                    </div>
 
-                  )
-                }
+</button>
 
 
-              </div>
 
 
-            ))
-          }
 
+{
+active===index &&
 
-          </div>
+<div
+className="
+px-5
+sm:px-6
+pb-6
+text-sm
+sm:text-base
+leading-7
+text-slate-600
+"
+>
 
+{faq.answer}
 
-        </div>
+</div>
 
+}
 
-      </section>
 
+</div>
 
 
+))
+}
 
 
+</div>
 
-      {/* CTA */}
 
+</div>
 
-      <section className="pb-24">
 
+</section>
 
-        <div className="container-custom">
 
 
-          <div className="rounded-3xl bg-blue-700 p-12 text-center">
 
 
-            <h2 className="text-4xl font-bold text-white">
 
-              Still Have Questions?
 
-            </h2>
 
+{/* CTA */}
 
-            <p className="mt-5 text-blue-100 text-lg">
 
-              Contact Tasvihan and discuss your business
-              requirements with us.
+<section
+className="
+pb-16
+sm:pb-20
+"
+>
 
-            </p>
 
+<div className="container-custom">
 
-            <Link
-              to="/contact"
-              className="inline-block mt-8 bg-white text-blue-700 px-8 py-4 rounded-xl font-semibold"
-            >
 
-              Contact Us
+<div
+className="
+rounded-3xl
+bg-blue-700
+px-6
+py-10
+sm:px-10
+sm:py-12
+lg:p-16
+text-center
+"
+>
 
-            </Link>
 
+<h2
+className="
+text-3xl
+sm:text-4xl
+font-bold
+text-white
+"
+>
 
-          </div>
+Still Have Questions?
 
+</h2>
 
-        </div>
 
 
-      </section>
+<p
+className="
+mt-5
+text-base
+sm:text-lg
+text-blue-100
+"
+>
 
+Contact Tasvihan and discuss your
+business requirements with us.
 
+</p>
 
-    </>
 
-  );
+
+<Link
+to="/contact"
+className="
+inline-flex
+mt-8
+rounded-xl
+bg-amber-500
+px-7
+py-3
+sm:px-8
+sm:py-4
+font-semibold
+text-white
+hover:bg-amber-600
+transition
+"
+>
+
+Contact Us
+
+</Link>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+</>
+
+);
 
 };
 

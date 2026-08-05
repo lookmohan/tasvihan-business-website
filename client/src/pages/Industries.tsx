@@ -1,317 +1,720 @@
 import { Link } from "react-router-dom";
+
 import {
-  Rocket,
-  ShoppingBag,
-  Factory,
-  HeartPulse,
-  GraduationCap,
-  Briefcase
+Rocket,
+ShoppingBag,
+Factory,
+HeartPulse,
+GraduationCap,
+Briefcase,
+ShieldCheck
 } from "lucide-react";
+
+import SEO from "../components/common/SEO";
 
 
 const Industries = () => {
 
 
-  const industries = [
-
-    {
-      title: "Startups",
-      icon: Rocket,
-      description:
-        "New businesses need proper financial structure from the beginning. We support startups with accounting, registration guidance, compliance assistance and business documentation.",
-      points:[
-        "Business setup guidance",
-        "Accounting support",
-        "GST and compliance assistance"
-      ]
-    },
+const industries = [
 
+{
+title:"Startups",
+icon:Rocket,
+description:
+"New businesses need proper financial structure from the beginning. We support startups with accounting, registration guidance, compliance assistance and business documentation.",
+points:[
+"Business setup guidance",
+"Accounting support",
+"GST and compliance assistance"
+]
+},
 
-    {
-      title: "Retail & E-Commerce",
-      icon: ShoppingBag,
-      description:
-        "Retail and online businesses require organized records and proper financial management. We provide support for maintaining business operations smoothly.",
-      points:[
-        "GST support",
-        "Sales record management",
-        "Financial documentation"
-      ]
-    },
 
+{
+title:"Retail & E-Commerce",
+icon:ShoppingBag,
+description:
+"Retail and online businesses require organized records and proper financial management. We provide support for maintaining business operations smoothly.",
+points:[
+"GST support",
+"Sales record management",
+"Financial documentation"
+]
+},
 
-    {
-      title: "Manufacturing",
-      icon: Factory,
-      description:
-        "Manufacturing businesses require structured records and compliance processes. We help businesses manage their financial documentation requirements.",
-      points:[
-        "Accounting assistance",
-        "Compliance support",
-        "Business documentation"
-      ]
-    },
 
+{
+title:"Manufacturing",
+icon:Factory,
+description:
+"Manufacturing businesses require structured records and compliance processes. We help businesses manage their financial documentation requirements.",
+points:[
+"Accounting assistance",
+"Compliance support",
+"Business documentation"
+]
+},
 
-    {
-      title: "Healthcare",
-      icon: HeartPulse,
-      description:
-        "Healthcare organizations need reliable financial management and documentation processes. We provide support based on business requirements.",
-      points:[
-        "Financial record support",
-        "Tax documentation",
-        "Compliance guidance"
-      ]
-    },
 
+{
+title:"Healthcare",
+icon:HeartPulse,
+description:
+"Healthcare organizations need reliable financial management and documentation processes. We provide support based on business requirements.",
+points:[
+"Financial record support",
+"Tax documentation",
+"Compliance guidance"
+]
+},
 
-    {
-      title: "Education",
-      icon: GraduationCap,
-      description:
-        "Educational institutions require organized accounting and operational records. We provide business support services suitable for educational organizations.",
-      points:[
-        "Accounting support",
-        "Payroll documentation",
-        "Compliance assistance"
-      ]
-    },
 
+{
+title:"Education",
+icon:GraduationCap,
+description:
+"Educational institutions require organized accounting and operational records. We provide business support services suitable for educational organizations.",
+points:[
+"Accounting support",
+"Payroll documentation",
+"Compliance assistance"
+]
+},
 
-    {
-      title: "Professional Firms",
-      icon: Briefcase,
-      description:
-        "Consultants and professional service providers can benefit from structured accounting and business management support.",
-      points:[
-        "Financial organization",
-        "Business documentation",
-        "Advisory support"
-      ]
-    }
 
-  ];
+{
+title:"Professional Firms",
+icon:Briefcase,
+description:
+"Consultants and professional service providers can benefit from structured accounting and business management support.",
+points:[
+"Financial organization",
+"Business documentation",
+"Advisory support"
+]
+}
 
+];
 
 
-  return (
 
-    <>
+return (
 
+<>
 
-      {/* Hero */}
 
-      <section className="pt-36 pb-20 bg-gradient-to-b from-blue-50 to-white">
+<SEO
 
-        <div className="container-custom">
+title="Industries We Support | Tasvihan Business Solutions"
 
+description="Tasvihan provides accounting, taxation and compliance support for startups, retail, manufacturing, healthcare, education and professional businesses."
 
-          <p className="text-blue-700 font-semibold">
-            Industries We Support
-          </p>
+/>
 
 
-          <h1 className="mt-4 text-5xl font-bold text-slate-900 leading-tight">
 
-            Business Solutions Designed For Different Industries
 
-          </h1>
 
+{/* HERO */}
 
-          <p className="mt-8 max-w-3xl text-lg text-slate-600 leading-8">
 
-            Every business has different financial and compliance
-            requirements. Tasvihan provides practical support
-            based on the needs of startups, small businesses
-            and growing organizations.
 
-          </p>
+<section
 
+className="
+pt-28
+sm:pt-32
+lg:pt-36
 
-        </div>
+pb-16
+sm:pb-20
 
-      </section>
+bg-gradient-to-b
+from-blue-50
+to-white
+"
 
+>
 
 
+<div className="container-custom">
 
 
-      {/* Industries */}
+<div className="max-w-4xl">
 
 
-      <section className="py-24">
 
+<span
 
-        <div className="container-custom">
+className="
+inline-block
 
+rounded-full
 
-          <div className="space-y-10">
+bg-amber-100
 
+px-4
 
-          {
-            industries.map((industry,index)=>{
+py-2
 
+text-sm
 
-              const Icon = industry.icon;
+font-semibold
 
+text-amber-700
+"
 
-              return (
+>
 
-                <div
-                  key={industry.title}
-                  className={`grid lg:grid-cols-2 gap-12 items-center rounded-3xl p-10 border border-slate-100 ${
-                    index%2!==0 ? "bg-slate-50" : "bg-white"
-                  }`}
-                >
+Industries We Support
 
+</span>
 
 
-                  <div>
 
 
-                    <div className="h-16 w-16 rounded-2xl bg-blue-100 flex items-center justify-center">
 
-                      <Icon
-                        size={35}
-                        className="text-blue-700"
-                      />
 
-                    </div>
+<h1
 
+className="
+mt-5
 
+text-3xl
+sm:text-4xl
+lg:text-6xl
 
-                    <h2 className="mt-6 text-3xl font-bold text-slate-900">
+font-bold
 
-                      {industry.title}
+leading-tight
 
-                    </h2>
+text-slate-900
+"
 
+>
 
+Business Solutions Designed For Different Industries
 
-                    <p className="mt-5 text-slate-600 leading-8">
+</h1>
 
-                      {industry.description}
 
-                    </p>
 
 
-                  </div>
 
+<p
 
+className="
+mt-6
+sm:mt-8
 
+text-base
+sm:text-lg
 
+leading-7
+sm:leading-8
 
-                  <div>
+text-slate-600
+"
 
+>
 
-                    <h3 className="text-xl font-bold text-slate-900">
+Every business has different financial and compliance
+requirements. Tasvihan provides practical support
+based on the needs of startups, small businesses
+and growing organizations.
 
-                      Support Includes
+</p>
 
-                    </h3>
 
 
-                    <ul className="mt-5 space-y-4">
+</div>
 
 
-                    {
-                      industry.points.map((point)=>(
+</div>
 
-                        <li
-                          key={point}
-                          className="flex gap-3 text-slate-600"
-                        >
 
-                          <span className="text-blue-700 font-bold">
-                            ✓
-                          </span>
+</section>
 
-                          {point}
 
-                        </li>
 
-                      ))
-                    }
 
 
-                    </ul>
 
 
-                  </div>
 
 
+{/* INDUSTRIES */}
 
-                </div>
 
-              );
 
+<section
 
-            })
-          }
+className="
+py-16
+sm:py-20
+lg:py-24
 
+bg-white
+"
 
-          </div>
+>
 
 
-        </div>
+<div className="container-custom">
 
 
-      </section>
 
+<div className="space-y-8 sm:space-y-10">
 
 
+{
 
+industries.map((industry,index)=>{
 
-      {/* CTA */}
 
-      <section className="pb-24">
+const Icon = industry.icon;
 
 
-        <div className="container-custom">
 
+return (
 
-          <div className="rounded-3xl bg-blue-700 p-12 text-center">
+<div
 
+key={industry.title}
 
-            <h2 className="text-4xl font-bold text-white">
+className={`
 
-              Need Business Support?
+grid
 
-            </h2>
+grid-cols-1
 
+lg:grid-cols-2
 
-            <p className="mt-5 text-blue-100 text-lg">
+gap-8
 
-              Discuss your requirements with Tasvihan
-              and find suitable solutions for your business.
+lg:gap-12
 
-            </p>
+items-center
 
+rounded-3xl
 
-            <Link
-              to="/contact"
-              className="inline-block mt-8 rounded-xl bg-white px-8 py-4 font-semibold text-blue-700"
-            >
+p-6
 
-              Contact Us
+sm:p-8
 
-            </Link>
+lg:p-10
 
+border
 
-          </div>
+border-slate-100
 
+${
 
-        </div>
+index % 2 !== 0
 
+?
 
-      </section>
+"bg-slate-50"
 
+:
 
+"bg-white"
 
-    </>
+}
 
-  );
+`}
+
+>
+
+
+
+
+
+
+{/* CONTENT */}
+
+
+
+<div>
+
+
+
+<div
+
+className="
+h-14
+
+w-14
+
+sm:h-16
+
+sm:w-16
+
+rounded-2xl
+
+bg-amber-100
+
+flex
+
+items-center
+
+justify-center
+
+text-amber-600
+"
+
+>
+
+
+<Icon size={34}/>
+
+
+</div>
+
+
+
+
+
+
+
+<h2
+
+className="
+mt-6
+
+text-2xl
+sm:text-3xl
+
+font-bold
+
+text-slate-900
+"
+
+>
+
+{industry.title}
+
+</h2>
+
+
+
+
+
+
+<p
+
+className="
+mt-5
+
+text-slate-600
+
+leading-7
+sm:leading-8
+"
+
+>
+
+{industry.description}
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+{/* SUPPORT */}
+
+
+
+<div
+
+className="
+rounded-2xl
+
+bg-white
+
+p-6
+
+sm:p-8
+
+border
+
+border-slate-100
+
+"
+
+>
+
+
+
+<h3
+
+className="
+text-xl
+
+font-bold
+
+text-slate-900
+"
+
+>
+
+Support Includes
+
+</h3>
+
+
+
+
+
+<ul
+
+className="
+mt-5
+
+space-y-4
+"
+
+>
+
+
+{
+
+industry.points.map((point)=>(
+
+
+<li
+
+key={point}
+
+className="
+flex
+
+gap-3
+
+items-start
+
+text-slate-600
+"
+
+>
+
+
+<ShieldCheck
+
+size={20}
+
+className="
+text-blue-700
+shrink-0
+"
+
+/>
+
+
+
+<span>
+
+{point}
+
+</span>
+
+
+
+</li>
+
+
+
+))
+
+}
+
+
+
+</ul>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+);
+
+
+})
+
+
+}
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+{/* CTA */}
+
+
+
+<section
+
+className="
+py-16
+sm:py-20
+"
+
+>
+
+
+<div className="container-custom">
+
+
+
+<div
+
+className="
+rounded-3xl
+
+bg-blue-700
+
+p-6
+
+sm:p-10
+
+lg:p-12
+
+text-center
+"
+
+>
+
+
+
+<h2
+
+className="
+text-3xl
+
+sm:text-4xl
+
+font-bold
+
+text-white
+"
+
+>
+
+Need Business Support?
+
+</h2>
+
+
+
+
+
+
+<p
+
+className="
+mt-4
+
+text-blue-100
+
+text-base
+
+sm:text-lg
+"
+
+>
+
+Discuss your requirements with Tasvihan
+and find suitable solutions for your business.
+
+</p>
+
+
+
+
+
+<Link
+
+to="/contact"
+
+className="
+inline-flex
+
+mt-8
+
+rounded-xl
+
+bg-amber-500
+
+px-7
+
+py-3
+
+sm:px-8
+
+sm:py-4
+
+font-semibold
+
+text-white
+
+transition
+
+hover:bg-amber-600
+"
+
+>
+
+Contact Us
+
+</Link>
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</>
+
+);
 
 };
 

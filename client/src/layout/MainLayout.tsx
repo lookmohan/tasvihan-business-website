@@ -3,31 +3,45 @@ import { Outlet } from "react-router-dom";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 
+
 const MainLayout = () => {
 
-return (
+    return (
 
-<div className="min-h-screen flex flex-col">
+        <div
+            className="
+            min-h-screen
+            w-full
+            flex
+            flex-col
+            bg-white
+            "
+        >
 
-
-<Navbar />
-
-
-<main className="flex-1 pt-20">
-
-<Outlet />
-
-</main>
-
-
-<Footer />
+            <Navbar />
 
 
-</div>
+            <main
+                className="
+                flex-1
+                pt-20
+                w-full
+                "
+            >
 
-);
+                <Outlet />
+
+            </main>
+
+
+            <Footer />
+
+
+        </div>
+
+    );
 
 };
 
 
-export default MainLayout;
+export default MainLayout;  

@@ -1,353 +1,870 @@
 import {
-  Phone,
-  Mail,
-  MapPin,
-  Clock
+Phone,
+Mail
 } from "lucide-react";
+
+import { Link } from "react-router-dom";
 
 
 const Contact = () => {
 
 
-  const contactDetails = [
+const contactDetails = [
 
-    {
-      icon: Phone,
-      title:"Phone",
-      value:"+91 98765 43210"
-    },
+{
+icon:Phone,
+title:"Phone",
+value:"+91 98765 43210",
+link:"tel:+919876543210"
+},
 
-    {
-      icon: Mail,
-      title:"Email",
-      value:"info@tasvihan.com"
-    },
+{
+icon:Mail,
+title:"Email",
+value:"info@tasvihan.com",
+link:"mailto:info@tasvihan.com"
+}
 
-    {
-      icon: MapPin,
-      title:"Address",
-      value:"Chennai, Tamil Nadu, India"
-    },
+];
 
-    {
-      icon: Clock,
-      title:"Working Hours",
-      value:"Mon - Sat : 9:30 AM - 6:30 PM"
-    }
 
-  ];
 
+return (
 
+<>
 
-  return (
+{/* HERO */}
 
-    <>
+<section
 
+className="
+pt-28
+sm:pt-32
+lg:pt-36
 
-      {/* Hero */}
+pb-16
+sm:pb-20
 
-      <section className="pt-36 pb-20 bg-gradient-to-b from-blue-50 to-white">
+bg-gradient-to-b
+from-blue-50
+to-white
+"
 
+>
 
-        <div className="container-custom">
+<div className="container-custom">
 
 
-          <p className="text-blue-700 font-semibold">
-            Contact Us
-          </p>
+<div className="max-w-4xl">
 
 
-          <h1 className="mt-4 text-5xl font-bold text-slate-900">
+<span
 
-            Let's Grow Your Business Together
+className="
+inline-block
 
-          </h1>
+rounded-full
 
+bg-amber-100
 
-          <p className="mt-8 max-w-3xl text-lg text-slate-600 leading-8">
+px-4
+py-2
 
-            Reach out to Tasvihan Business Solutions for
-            accounting, taxation, registration and business
-            support services.
+text-sm
 
-          </p>
+font-semibold
 
+text-amber-700
+"
 
-        </div>
+>
 
+Contact Us
 
-      </section>
+</span>
 
 
 
 
+<h1
 
+className="
+mt-5
 
-      {/* Contact Section */}
+text-3xl
 
-      <section className="py-24">
+sm:text-4xl
 
+lg:text-6xl
 
-        <div className="container-custom">
+font-bold
 
+leading-tight
 
-          <div className="grid lg:grid-cols-2 gap-12">
+text-slate-900
+"
 
+>
 
+Let's Grow Your Business Together
 
+</h1>
 
 
-            {/* Details */}
 
-            <div>
 
 
-              <h2 className="text-3xl font-bold text-slate-900">
+<p
 
-                Get In Touch
+className="
+mt-6
 
-              </h2>
+sm:mt-8
 
+text-base
 
+sm:text-lg
 
-              <p className="mt-5 text-slate-600 leading-7">
+leading-7
 
-                Share your business requirements with us.
-                Our team will understand your needs and
-                guide you with suitable solutions.
+sm:leading-8
 
-              </p>
+text-slate-600
 
+max-w-3xl
+"
 
+>
 
+Reach out to Tasvihan Business Solutions for
+accounting, taxation, registration and business
+support services.
 
-              <div className="mt-10 space-y-6">
+</p>
 
 
-              {
-                contactDetails.map((item)=>{
 
+</div>
 
-                  const Icon = item.icon;
 
+</div>
 
-                  return (
 
-                    <div
-                      key={item.title}
-                      className="flex gap-5 items-center"
-                    >
+</section>
 
-                      <div className="h-14 w-14 rounded-xl bg-blue-100 flex items-center justify-center">
 
 
-                        <Icon
-                          className="text-blue-700"
-                        />
 
 
-                      </div>
 
 
 
-                      <div>
+{/* CONTACT SECTION */}
 
-                        <h3 className="font-semibold text-slate-900">
 
-                          {item.title}
+<section
 
-                        </h3>
+className="
+py-16
 
+sm:py-20
 
-                        <p className="text-slate-600">
+lg:py-24
 
-                          {item.value}
+bg-white
+"
 
-                        </p>
+>
 
 
-                      </div>
+<div className="container-custom">
 
 
-                    </div>
 
-                  );
+<div
 
+className="
+grid
 
-                })
-              }
+grid-cols-1
 
+lg:grid-cols-2
 
-              </div>
+gap-10
 
+lg:gap-16
 
-            </div>
+items-start
+"
 
+>
 
 
 
 
 
 
-            {/* Form */}
+{/* LEFT SIDE */}
 
 
-            <div className="card p-10 border border-slate-100">
+<div>
 
 
-              <h2 className="text-3xl font-bold text-slate-900">
+<h2
 
-                Send Us A Message
+className="
+text-3xl
 
-              </h2>
+sm:text-4xl
 
+font-bold
 
+text-slate-900
+"
 
-              <form className="mt-8 space-y-5">
+>
 
+Get In Touch
 
-                <input
-                  type="text"
-                  placeholder="Full Name"
-                  className="rounded-xl p-4"
-                />
+</h2>
 
 
 
-                <input
-                  type="email"
-                  placeholder="Email Address"
-                  className="rounded-xl p-4"
-                />
 
 
+<p
 
-                <input
-                  type="tel"
-                  placeholder="Phone Number"
-                  className="rounded-xl p-4"
-                />
+className="
+mt-5
 
+text-slate-600
 
+leading-7
 
-                <select
-                  className="rounded-xl p-4"
-                >
+sm:leading-8
+"
 
-                  <option>
-                    Select Service
-                  </option>
+>
 
-                  <option>
-                    Accounting Services
-                  </option>
+Share your business requirements with us.
+Our team will understand your needs and
+guide you with suitable solutions.
 
-                  <option>
-                    GST Services
-                  </option>
+</p>
 
-                  <option>
-                    Income Tax Services
-                  </option>
 
-                  <option>
-                    Business Registration
-                  </option>
 
-                  <option>
-                    Compliance Services
-                  </option>
 
-                  <option>
-                    Business Advisory
-                  </option>
 
 
-                </select>
 
+{/* CONTACT DETAILS */}
 
 
 
+<div
 
-                <textarea
-                  rows={5}
-                  placeholder="Your Message"
-                  className="rounded-xl p-4"
-                />
+className="
+mt-8
 
+space-y-5
+"
 
+>
 
 
+{
 
-                <button
-                  type="submit"
-                  className="btn-primary w-full"
-                >
+contactDetails.map((item)=>{
 
-                  Send Message
 
-                </button>
+const Icon=item.icon;
 
 
-              </form>
 
+return (
 
-            </div>
 
+<a
 
+key={item.title}
 
-          </div>
+href={item.link}
 
+className="
+flex
 
-        </div>
+gap-4
 
+sm:gap-5
 
-      </section>
+items-center
 
+rounded-2xl
 
+p-4
 
+transition
 
+hover:bg-slate-50
+"
 
-      {/* CTA */}
+>
 
 
-      <section className="pb-24">
 
+<div
 
-        <div className="container-custom">
+className="
+h-12
 
+w-12
 
-          <div className="rounded-3xl bg-blue-700 p-12 text-center">
+sm:h-14
 
+sm:w-14
 
-            <h2 className="text-4xl font-bold text-white">
+rounded-xl
 
-              Ready To Build A Stronger Business?
+bg-amber-100
 
-            </h2>
+flex
 
+items-center
 
-            <p className="mt-5 text-blue-100 text-lg">
+justify-center
 
-              Get guidance for accounting, taxation,
-              compliance and business requirements.
+shrink-0
+"
 
-            </p>
+>
 
 
-          </div>
+<Icon
 
+className="
+text-amber-600
+"
 
-        </div>
+/>
 
 
-      </section>
+</div>
 
 
 
-    </>
 
-  );
+
+<div>
+
+
+<h3
+
+className="
+font-semibold
+
+text-slate-900
+"
+
+>
+
+{item.title}
+
+</h3>
+
+
+
+
+
+<p
+
+className="
+text-sm
+
+sm:text-base
+
+text-slate-600
+"
+
+>
+
+{item.value}
+
+</p>
+
+
+
+</div>
+
+
+
+
+</a>
+
+
+)
+
+
+})
+
+
+}
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+{/* GOOGLE MAP */}
+
+
+
+<div
+
+className="
+mt-8
+
+overflow-hidden
+
+rounded-3xl
+
+border
+
+border-slate-100
+
+shadow-sm
+"
+
+>
+
+
+<iframe
+
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3243.1333440569233!2d80.14853727412279!3d13.118901511633648!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5263a72d63d28f%3A0x1955d69996a768ac!2sTavish%20Academy!5e1!3m2!1sen!2sin!4v1785915589168!5m2!1sen!2sin"
+
+className="
+w-full
+
+h-64
+
+sm:h-80
+
+lg:h-96
+"
+
+style={{
+border:0
+}}
+
+allowFullScreen
+
+loading="lazy"
+
+referrerPolicy="strict-origin-when-cross-origin"
+
+/>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+{/* RIGHT SIDE FORM */}
+
+
+<div
+
+className="
+card
+
+p-6
+
+sm:p-8
+
+lg:p-10
+
+border
+
+border-slate-100
+"
+
+>
+
+
+<h2
+
+className="
+text-2xl
+
+sm:text-3xl
+
+font-bold
+
+text-slate-900
+"
+
+>
+
+Send Us A Message
+
+</h2>
+
+
+
+
+
+
+<form
+
+className="
+mt-6
+
+sm:mt-8
+
+space-y-5
+"
+
+>
+
+
+<input
+
+type="text"
+
+placeholder="Full Name"
+
+className="
+rounded-xl
+
+p-4
+"
+
+/>
+
+
+
+
+
+<input
+
+type="email"
+
+placeholder="Email Address"
+
+className="
+rounded-xl
+
+p-4
+"
+
+/>
+
+
+
+
+
+<input
+
+type="tel"
+
+placeholder="Phone Number"
+
+className="
+rounded-xl
+
+p-4
+"
+
+/>
+
+
+
+
+
+<select
+
+className="
+rounded-xl
+
+p-4
+"
+
+>
+
+
+<option>
+Select Service
+</option>
+
+
+<option>
+Accounting Services
+</option>
+
+
+<option>
+GST Services
+</option>
+
+
+<option>
+Income Tax Services
+</option>
+
+
+<option>
+Business Registration
+</option>
+
+
+<option>
+Compliance Services
+</option>
+
+
+<option>
+Business Advisory
+</option>
+
+
+
+</select>
+
+
+
+
+
+
+
+<textarea
+
+rows={5}
+
+placeholder="Your Message"
+
+className="
+rounded-xl
+
+p-4
+"
+
+/>
+
+
+
+
+
+
+
+<button
+
+type="submit"
+
+className="
+btn-primary
+
+w-full
+"
+
+>
+
+Send Message
+
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+{/* CTA */}
+
+
+
+<section
+
+className="
+pb-16
+
+sm:pb-20
+
+lg:pb-24
+"
+
+>
+
+
+<div className="container-custom">
+
+
+<div
+
+className="
+rounded-3xl
+
+bg-blue-700
+
+px-6
+
+py-10
+
+
+sm:px-10
+
+sm:py-12
+
+
+lg:p-16
+
+text-center
+"
+
+>
+
+
+
+<h2
+
+className="
+text-3xl
+
+sm:text-4xl
+
+font-bold
+
+text-white
+"
+
+>
+
+Ready To Build A Stronger Business?
+
+</h2>
+
+
+
+
+
+<p
+
+className="
+mt-5
+
+text-blue-100
+
+text-base
+
+sm:text-lg
+"
+
+>
+
+Get guidance for accounting, taxation,
+compliance and business requirements.
+
+</p>
+
+
+
+
+
+<Link
+
+to="/services"
+
+className="
+inline-flex
+
+mt-8
+
+rounded-xl
+
+bg-amber-500
+
+px-7
+
+py-3
+
+
+sm:px-8
+
+sm:py-4
+
+
+font-semibold
+
+text-white
+
+transition
+
+hover:bg-amber-600
+"
+
+>
+
+Explore Services
+
+</Link>
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</>
+
+);
 
 };
 

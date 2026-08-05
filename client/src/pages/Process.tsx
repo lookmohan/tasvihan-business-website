@@ -1,326 +1,558 @@
 import { Link } from "react-router-dom";
 import {
-  MessageCircle,
-  FileCheck,
-  Settings,
-  CheckCircle
+MessageCircle,
+FileCheck,
+Settings,
+CheckCircle
 } from "lucide-react";
-
 
 const Process = () => {
 
 
-  const steps = [
+const steps = [
 
-    {
-      number:"01",
-      title:"Initial Consultation",
-      icon:MessageCircle,
-      description:
-        "We understand your business requirements, challenges and the type of support you need."
-    },
+{
+number:"01",
+title:"Initial Consultation",
+icon:MessageCircle,
+description:
+"We understand your business requirements, challenges and the type of support you need."
+},
 
 
-    {
-      number:"02",
-      title:"Document Collection",
-      icon:FileCheck,
-      description:
-        "Required information and documents are collected to begin the service process smoothly."
-    },
+{
+number:"02",
+title:"Document Collection",
+icon:FileCheck,
+description:
+"Required information and documents are collected to begin the service process smoothly."
+},
 
 
-    {
-      number:"03",
-      title:"Processing & Review",
-      icon:Settings,
-      description:
-        "The required work is processed carefully with proper review and necessary compliance checks."
-    },
+{
+number:"03",
+title:"Processing & Review",
+icon:Settings,
+description:
+"The required work is processed carefully with proper review and necessary compliance checks."
+},
 
 
-    {
-      number:"04",
-      title:"Completion & Support",
-      icon:CheckCircle,
-      description:
-        "After completion, we provide guidance and support for the next steps based on your requirements."
-    }
+{
+number:"04",
+title:"Completion & Support",
+icon:CheckCircle,
+description:
+"After completion, we provide guidance and support for the next steps based on your requirements."
+}
 
-  ];
 
+];
 
 
-  return (
 
-    <>
 
+return (
 
-      {/* Hero */}
+<>
 
-      <section className="pt-36 pb-20 bg-gradient-to-b from-blue-50 to-white">
 
+{/* HERO */}
 
-        <div className="container-custom">
+<section
+className="
+pt-28
+sm:pt-32
+lg:pt-36
+pb-16
+sm:pb-20
+bg-gradient-to-b
+from-blue-50
+to-white
+"
+>
 
 
-          <p className="text-blue-700 font-semibold">
-            Our Process
-          </p>
+<div className="container-custom">
 
 
-          <h1 className="mt-4 text-5xl font-bold text-slate-900 leading-tight">
+<span
+className="
+inline-block
+rounded-full
+bg-amber-100
+px-4
+py-2
+text-sm
+font-semibold
+text-amber-700
+"
+>
 
-            A Simple And Transparent Approach To Business Support
+Our Process
 
-          </h1>
+</span>
 
 
-          <p className="mt-8 max-w-3xl text-lg text-slate-600 leading-8">
 
-            We follow a structured process to understand your
-            requirements, organize necessary information and
-            provide suitable business support solutions.
+<h1
+className="
+mt-5
+max-w-4xl
+text-3xl
+sm:text-4xl
+lg:text-6xl
+font-bold
+leading-tight
+text-slate-900
+"
+>
 
-          </p>
+A Simple And Transparent Approach
+To Business Support
 
+</h1>
 
-        </div>
 
 
-      </section>
+<p
+className="
+mt-6
+max-w-3xl
+text-base
+sm:text-lg
+leading-7
+sm:leading-8
+text-slate-600
+"
+>
 
+We follow a structured process to understand your
+requirements, organize necessary information and
+provide suitable business support solutions.
 
+</p>
 
 
+</div>
 
 
-      {/* Steps */}
+</section>
 
-      <section className="py-24">
 
 
-        <div className="container-custom">
 
 
-          <div className="grid md:grid-cols-2 gap-8">
 
 
-          {
-            steps.map((step)=>{
 
+{/* PROCESS STEPS */}
 
-              const Icon = step.icon;
 
+<section
+className="
+py-16
+sm:py-20
+lg:py-24
+"
+>
 
-              return (
 
-                <div
-                  key={step.number}
-                  className="card p-10 border border-slate-100"
-                >
+<div className="container-custom">
 
 
-                  <div className="flex items-center justify-between">
+<div
+className="
+grid
+grid-cols-1
+md:grid-cols-2
+gap-6
+lg:gap-8
+"
+>
 
 
-                    <div className="h-16 w-16 rounded-2xl bg-blue-100 flex items-center justify-center">
+{
+steps.map((step)=>{
 
 
-                      <Icon
-                        size={32}
-                        className="text-blue-700"
-                      />
+const Icon = step.icon;
 
 
-                    </div>
+return (
 
 
+<div
+key={step.number}
+className="
+card
+p-6
+sm:p-8
+lg:p-10
+"
+>
 
-                    <span className="text-5xl font-bold text-slate-100">
 
-                      {step.number}
+<div
+className="
+flex
+items-center
+justify-between
+"
+>
 
-                    </span>
 
+<div
+className="
+h-14
+w-14
+sm:h-16
+sm:w-16
+rounded-2xl
+bg-amber-100
+flex
+items-center
+justify-center
+text-amber-600
+"
+>
 
-                  </div>
+<Icon
+size={30}
+/>
 
 
+</div>
 
 
-                  <h2 className="mt-8 text-2xl font-bold text-slate-900">
 
-                    {step.title}
+<span
+className="
+text-4xl
+sm:text-5xl
+font-bold
+text-slate-100
+"
+>
 
-                  </h2>
+{step.number}
 
+</span>
 
 
+</div>
 
-                  <p className="mt-4 text-slate-600 leading-7">
 
-                    {step.description}
 
-                  </p>
 
 
-                </div>
+<h2
+className="
+mt-6
+text-xl
+sm:text-2xl
+font-bold
+text-slate-900
+"
+>
 
-              );
+{step.title}
 
+</h2>
 
-            })
-          }
 
 
-          </div>
+<p
+className="
+mt-4
+text-sm
+sm:text-base
+leading-7
+sm:leading-8
+text-slate-600
+"
+>
 
+{step.description}
 
-        </div>
+</p>
 
 
-      </section>
+</div>
 
 
+)
 
 
+})
 
+}
 
-      {/* Why Process */}
 
-      <section className="py-20 bg-slate-50">
+</div>
 
 
-        <div className="container-custom">
+</div>
 
 
-          <div className="max-w-3xl">
+</section>
 
 
-            <h2 className="text-4xl font-bold text-slate-900">
 
-              Why Our Process Works
 
-            </h2>
 
 
-            <p className="mt-6 text-slate-600 leading-8">
 
-              A clear process helps businesses understand every
-              stage of the service journey. We focus on proper
-              communication, organized documentation and
-              practical solutions.
 
-            </p>
 
+{/* WHY PROCESS */}
 
 
-            <div className="mt-8 space-y-4">
+<section
+className="
+py-16
+sm:py-20
+bg-slate-50
+"
+>
 
 
-              <div className="flex gap-3">
+<div className="container-custom">
 
-                <CheckCircle className="text-blue-700"/>
 
-                <span className="text-slate-600">
-                  Clear communication throughout the process
-                </span>
+<div className="max-w-3xl">
 
-              </div>
 
+<span
+className="
+inline-block
+rounded-full
+bg-blue-100
+px-4
+py-2
+text-sm
+font-semibold
+text-blue-700
+"
+>
 
+Our Advantage
 
-              <div className="flex gap-3">
+</span>
 
-                <CheckCircle className="text-blue-700"/>
 
-                <span className="text-slate-600">
-                  Organized handling of requirements
-                </span>
 
-              </div>
+<h2
+className="
+mt-5
+text-3xl
+sm:text-4xl
+font-bold
+text-slate-900
+"
+>
 
+Why Our Process Works
 
+</h2>
 
-              <div className="flex gap-3">
 
-                <CheckCircle className="text-blue-700"/>
 
-                <span className="text-slate-600">
-                  Focus on accuracy and timely completion
-                </span>
 
-              </div>
+<p
+className="
+mt-5
+text-base
+sm:text-lg
+leading-7
+sm:leading-8
+text-slate-600
+"
+>
 
+A clear process helps businesses understand every
+stage of the service journey. We focus on proper
+communication, organized documentation and
+practical solutions.
 
-            </div>
+</p>
 
 
-          </div>
 
 
-        </div>
+<div className="mt-8 space-y-5">
 
 
-      </section>
+{
 
+[
+"Clear communication throughout the process",
+"Organized handling of requirements",
+"Focus on accuracy and timely completion"
+]
 
+.map((item)=>(
 
 
+<div
+key={item}
+className="
+flex
+items-start
+gap-3
+"
+>
 
 
+<CheckCircle
+size={22}
+className="
+mt-1
+text-blue-700
+shrink-0
+"
+/>
 
-      {/* CTA */}
 
-      <section className="py-20">
 
+<p
+className="
+text-slate-600
+text-sm
+sm:text-base
+"
+>
 
-        <div className="container-custom">
+{item}
 
+</p>
 
-          <div className="rounded-3xl bg-blue-700 p-12 text-center">
 
 
-            <h2 className="text-4xl font-bold text-white">
+</div>
 
-              Ready To Start Your Business Journey?
 
-            </h2>
+))
 
 
-            <p className="mt-5 text-blue-100 text-lg">
+}
 
-              Talk with Tasvihan and understand how we can
-              support your business requirements.
 
-            </p>
+</div>
 
 
 
-            <Link
-              to="/contact"
-              className="inline-block mt-8 rounded-xl bg-white px-8 py-4 font-semibold text-blue-700"
-            >
+</div>
 
-              Book Consultation
 
-            </Link>
+</div>
 
 
-          </div>
+</section>
 
 
-        </div>
 
 
-      </section>
 
 
 
-    </>
 
-  );
+
+{/* CTA */}
+
+
+<section
+className="
+py-16
+sm:py-20
+"
+>
+
+
+<div className="container-custom">
+
+
+<div
+className="
+rounded-3xl
+bg-blue-700
+px-6
+py-10
+sm:px-10
+sm:py-12
+lg:p-16
+text-center
+"
+>
+
+
+<h2
+className="
+text-3xl
+sm:text-4xl
+font-bold
+text-white
+"
+>
+
+Ready To Start Your Business Journey?
+
+</h2>
+
+
+
+<p
+className="
+mt-5
+text-base
+sm:text-lg
+text-blue-100
+"
+>
+
+Talk with Tasvihan and understand how we can
+support your business requirements.
+
+</p>
+
+
+
+<Link
+to="/contact"
+className="
+inline-flex
+mt-8
+rounded-xl
+bg-amber-500
+px-7
+py-3
+sm:px-8
+sm:py-4
+font-semibold
+text-white
+transition
+hover:bg-amber-600
+"
+>
+
+Book Consultation
+
+</Link>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</>
+
+);
 
 };
 

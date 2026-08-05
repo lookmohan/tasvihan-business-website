@@ -1,49 +1,240 @@
 import { ArrowRight } from "lucide-react";
-import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+
+import Container from "../ui/Container";
+
 
 const CTA = () => {
-  return (
-    <section className="bg-gradient-to-r from-blue-700 to-indigo-700 py-24 text-white">
-      <div className="mx-auto max-w-6xl px-6 text-center">
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="text-4xl font-bold lg:text-5xl"
-        >
-          Ready to Build a Stronger Business?
-        </motion.h2>
 
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.15 }}
-          viewport={{ once: true }}
-          className="mx-auto mt-6 max-w-2xl text-lg text-blue-100"
-        >
-          Get expert guidance on accounting, taxation, compliance, and business
-          growth from experienced professionals.
-        </motion.p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.3 }}
-          viewport={{ once: true }}
-          className="mt-10 flex flex-col justify-center gap-4 sm:flex-row"
-        >
-          <button className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-8 py-4 font-semibold text-blue-700 transition hover:bg-slate-100">
-            Book Free Consultation
-            <ArrowRight size={18} />
-          </button>
+    return (
 
-          <button className="rounded-xl border border-white/30 px-8 py-4 font-semibold text-white transition hover:bg-white/10">
-            Explore Services
-          </button>
-        </motion.div>
-      </div>
-    </section>
-  );
+        <section
+
+            className="
+            py-16
+
+            sm:py-20
+
+            lg:py-24
+
+            "
+
+        >
+
+            <Container>
+
+
+                <div
+
+                    className="
+                    rounded-3xl
+
+                    bg-blue-900
+
+                    px-6
+
+                    py-12
+
+                    text-center
+
+                    sm:px-10
+
+                    lg:px-16
+
+                    lg:py-16
+
+                    "
+
+                >
+
+
+
+                    <h2
+
+                        className="
+                        text-3xl
+
+                        font-bold
+
+                        text-white
+
+                        sm:text-4xl
+
+                        lg:text-5xl
+
+                        "
+
+                    >
+
+                        Ready To Grow Your Business?
+
+
+                    </h2>
+
+
+
+
+
+                    <p
+
+                        className="
+                        mx-auto
+
+                        mt-5
+
+                        max-w-2xl
+
+                        text-base
+
+                        leading-7
+
+                        text-blue-100
+
+                        sm:text-lg
+
+                        sm:leading-8
+
+                        "
+
+                    >
+
+                        Get expert accounting, taxation and compliance support from trusted professionals.
+
+                    </p>
+
+
+
+
+
+                    <div
+
+                        className="
+                        mt-8
+
+                        flex
+
+                        flex-col
+
+                        items-center
+
+                        justify-center
+
+                        gap-4
+
+                        sm:flex-row
+
+                        "
+
+                    >
+
+
+
+                        <Link
+
+                            to="/contact"
+
+                            className="
+                            flex
+
+                            items-center
+
+                            justify-center
+
+                            gap-2
+
+                            rounded-xl
+
+                            bg-amber-500
+
+                            px-7
+
+                            py-3.5
+
+                            font-semibold
+
+                            text-white
+
+                            transition
+
+                            hover:bg-amber-600
+
+                            hover:-translate-y-1
+
+                            sm:px-8
+
+                            sm:py-4
+
+                            "
+
+                        >
+
+                            Contact Us
+
+                            <ArrowRight size={18}/>
+
+                        </Link>
+
+
+
+
+
+                        <Link
+
+                            to="/services"
+
+                            className="
+                            rounded-xl
+
+                            border
+
+                            border-white/30
+
+                            px-7
+
+                            py-3.5
+
+                            font-semibold
+
+                            text-white
+
+                            transition
+
+                            hover:bg-white/10
+
+                            sm:px-8
+
+                            sm:py-4
+
+                            "
+
+                        >
+
+                            View Services
+
+                        </Link>
+
+
+
+                    </div>
+
+
+
+
+                </div>
+
+
+
+            </Container>
+
+
+        </section>
+
+
+    );
+
+
 };
+
 
 export default CTA;
